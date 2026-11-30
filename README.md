@@ -57,3 +57,5 @@ Anything written for Faris or for outside people must also pass NO_AI_SLOP.md.
 - prompts/                 the four special review modes (hook, objection, premortem, red team)
 - docs/SKILL_laptop_version.md   how the laptop team uses Council (contains laptop paths; ignore those)
 - batch_example.txt        a blank decision batch
+
+To strip AI co-author and "Generated with/by" lines from your commit messages, enable the repo hook once with `git config core.hooksPath .githooks`.
